@@ -2,7 +2,7 @@
 require __DIR__ . '/db.php';
 require 'vendor/autoload.php';
 
-\Stripe\Stripe::setApiKey('sk_test_51RuwolDNnyN2gYAykUTZOyypa3esKP6Y2DWhdJCSAvwThxsCQhfIx02MQjc9ktUD1hmes4CDQg9UPvu1lb0TURv800J7dPNGbO'); 
+\Stripe\Stripe::setApiKey(''); 
 
 header('Content-Type: application/json');
 

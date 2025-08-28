@@ -13,7 +13,7 @@ require __DIR__ . '/db.php';
 </form>
 
 <script>
-const stripe = Stripe("pk_test_51RuwolDNnyN2gYAyLDvFxF7tcdlUE6uOsvdrCTlJMFW2QOZBoql6hnC3Y4VvhzadEWw1OHpy62kWmyh7z8SIaeBR00FotjwKYB"); // Your publishable key
+const stripe = Stripe(""); // Your publishable key
 const elements = stripe.elements();
 const card = elements.create('card');
 card.mount('#card-element');
